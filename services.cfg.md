@@ -3,7 +3,6 @@ Example:
 ```
 nagios_service 'default-service' do
   options 'service_description'    => 'default-service',
-          'name'                   => 'default-service',
           'active_checks_enabled'  => 1,
           'passive_checks_enabled' => 1,
           'parallelize_check'      => 1,
@@ -19,7 +18,6 @@ To create services as objects, you call the create method on the class.
 Example:
 ```ruby
 obj = Nagios::Service.create('default-service')
-obj.name = 'default-service'
 obj.active_checks_enabled = 1
 obj.passive_checks_enabled = 1
 obj.parallelize_check = 1
