@@ -18,7 +18,7 @@ hostgroup.push(winbox1)
 
 or
 
-hostgroup.push(Nagios::Host.create('winbox2')
+hostgroup.push(Nagios::Host.create('winbox2'))
 ```
   
 Configurable items are:
