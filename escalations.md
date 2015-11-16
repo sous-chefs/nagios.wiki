@@ -19,12 +19,12 @@ Then, in the service data bag,
 {
   "id": "my-service",
   // ...
-  "use_escalation": "15-minute-escalation"
+  "use": "15-minute-escalation"
 }
 ```
   
 You can also define escalations using wildcards, like so:  
-  
+*** Note this option is currently not supported ***
 ```javascript
 {
   "id": "first-warning",
