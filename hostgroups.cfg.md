@@ -3,7 +3,7 @@ Example:
 ```
 nagios_hostgroup 'windows' do
   options 'alias'   => 'All windows servers',
-          'members' => 'winbox1, winbox2',
+          'members' => 'winbox1, winbox2'
 end
 ```
 
