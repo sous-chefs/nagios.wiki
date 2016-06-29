@@ -78,27 +78,26 @@ include_recipe 'nagios::default'
 
 nodes = search(:node, "*:*")
 
-  nodes.each do |n|
-    icon = nil
-    case n['os']
-    when /windows/
-      icon = 'win40.png'
-    when /linux/
-      icon = 'linux40.png'
-    end
+nodes.each do |n|
+  icon = nil
+  case n['os']
+  when /windows/
+    icon = 'win40.png'
+  when /linux/
+    icon = 'linux40.png'
+  end
 
-    case n['family']
-    when /rhel/
-      icon = 'redhat.png'
-    when /aix/
-      icon = 'aix.png'
-    when /apple/
-      icon = 'apple.png'
-    end # YOU CAN APPEND THIS LIST WITH ALL THE COMBINATIONS THAT YOU HAVE
-    icon
- 
-    nagios_host n['hostname'] do
-      options 'icon_image' => icon
-    end
+  case n['family']
+  when /rhel/
+    icon = 'redhat.png'
+  when /aix/
+    icon = 'aix.png'
+  when /apple/
+    icon = 'apple.png'
+  end # YOU CAN APPEND THIS LIST WITH ALL THE COMBINATIONS THAT YOU HAVE
+  icon
+
+  nagios_host n['hostname'] do
+    options 'icon_image' => icon
   end
 end
