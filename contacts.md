@@ -13,7 +13,7 @@ Example `nagios_contacts` data bag item
 }
 ```
   
-Example `nagios_contactgroup` data bag item
+Example `nagios_contactgroups` data bag item
   
 ```javascript
 {
